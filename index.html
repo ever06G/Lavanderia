@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BubbleXpress — Lavandería Express</title>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="#" class="nav__logo">
+    <span class="logo-icon">🫧</span>
+    BubbleXpress
+  </a>
+  <ul class="nav__links">
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#precios">Precios</a></li>
+    <li><a href="#pasos">¿Cómo funciona?</a></li>
+    <li><a href="#testimonios">Reseñas</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <a href="https://wa.me/18090000000" target="_blank" class="btn btn--primary nav__cta">
+    💬 Reservar por WhatsApp
+  </a>
+  <button class="burger" id="burger" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-overlay" id="mobileOverlay"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="#servicios" class="mobile-link">Servicios</a>
+  <a href="#precios" class="mobile-link">Precios</a>
+  <a href="#pasos" class="mobile-link">¿Cómo funciona?</a>
+  <a href="#testimonios" class="mobile-link">Reseñas</a>
+  <a href="#contacto" class="mobile-link">Contacto</a>
+  <a href="https://wa.me/18090000000" class="btn btn--primary" style="margin-top:1rem;text-align:center">💬 Reservar Ahora</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__bg">
+    <img src="https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?w=1600&q=80" alt="Lavandería" class="hero__bg-img"/>
+    <div class="hero__overlay"></div>
+  </div>
+  <div class="hero__content reveal">
+    <div class="hero__badge">⚡ Entrega garantizada en 24 horas</div>
+    <h1 class="hero__title">Tu ropa <span>limpia,</span><br>fresca y lista<br><span>hoy mismo</span></h1>
+    <p class="hero__sub">Lavandería express con recogida a domicilio. Lavamos, planchamos y entregamos — sin que muevas un dedo. 🫧</p>
+    <div class="hero__actions">
+      <a href="https://wa.me/18090000000" target="_blank" class="btn btn--primary btn--xl">💬 Pedir Recogida Ahora</a>
+      <a href="#precios" class="btn btn--white btn--xl">Ver Precios</a>
+    </div>
+    <div class="hero__trust">
+      <div class="trust-pill">⭐ 4.9 / 5 en reseñas</div>
+      <div class="trust-pill">✓ +500 clientes</div>
+      <div class="trust-pill">🚚 Recogida gratis</div>
+      <div class="trust-pill">↩ Garantía total</div>
+    </div>
+  </div>
+  <div class="hero__card reveal reveal--delay">
+    <div class="hero-stat"><span class="hero-stat__num">24h</span><span class="hero-stat__txt">Entrega express</span></div>
+    <div class="hero-stat__divider"></div>
+    <div class="hero-stat"><span class="hero-stat__num">$150</span><span class="hero-stat__txt">Desde por carga</span></div>
+    <div class="hero-stat__divider"></div>
+    <div class="hero-stat"><span class="hero-stat__num">500+</span><span class="hero-stat__txt">Clientes felices</span></div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker__track">
+    <span>🫧 RECOGIDA A DOMICILIO GRATIS &nbsp;•&nbsp; ⚡ ENTREGA EN 24 HORAS &nbsp;•&nbsp; 👕 ROPA PERFECTAMENTE DOBLADA &nbsp;•&nbsp; 🌸 ELIGE TU AROMA FAVORITO &nbsp;•&nbsp; ✓ GARANTÍA DE SATISFACCIÓN &nbsp;•&nbsp; 📱 NOTIFICACIÓN POR WHATSAPP &nbsp;•&nbsp; 🏢 PLANES EMPRESARIALES &nbsp;•&nbsp; 🫧 RECOGIDA A DOMICILIO GRATIS &nbsp;•&nbsp; ⚡ ENTREGA EN 24 HORAS &nbsp;•&nbsp; 👕 ROPA PERFECTAMENTE DOBLADA &nbsp;•&nbsp; 🌸 ELIGE TU AROMA FAVORITO &nbsp;•&nbsp; ✓ GARANTÍA DE SATISFACCIÓN &nbsp;•&nbsp;</span>
+  </div>
+</div>
+
+<!-- STATS -->
+<section class="statsbar">
+  <div class="container statsbar__grid">
+    <div class="sbar reveal"><span class="sbar__emoji">👥</span><div><strong>500+</strong><span>Clientes satisfechos</span></div></div>
+    <div class="sbar reveal"><span class="sbar__emoji">⚡</span><div><strong>24 hrs</strong><span>Tiempo de entrega</span></div></div>
+    <div class="sbar reveal"><span class="sbar__emoji">⭐</span><div><strong>4.9 / 5</strong><span>Calificación promedio</span></div></div>
+    <div class="sbar reveal"><span class="sbar__emoji">🏆</span><div><strong>3+ años</strong><span>De experiencia</span></div></div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="servicios" id="servicios">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="label-tag">— Nuestros servicios</p>
+      <h2>Todo lo que tu ropa <span>necesita</span></h2>
+      <p class="section-sub">Desde lavado básico hasta servicio premium. Escoge el que mejor se adapte a ti.</p>
+    </div>
+    <div class="servicios__grid">
+
+      <div class="srv-card reveal">
+        <div class="srv-card__img-wrap">
+          <img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=500&q=80" alt="Lavado y secado" class="srv-card__img"/>
+          <div class="srv-card__overlay"></div>
+        </div>
+        <div class="srv-card__body">
+          <div class="srv-card__icon">🫧</div>
+          <h3>Lavado & Secado</h3>
+          <p>Lavamos tu ropa con detergentes premium. Temperatura controlada según el tipo de tela.</p>
+          <ul><li>✓ Separación por colores</li><li>✓ Detergente hipoalergénico disponible</li><li>✓ Secado completo garantizado</li></ul>
+          <a href="#contacto" class="srv-link">Solicitar →</a>
+        </div>
+      </div>
+
+      <div class="srv-card srv-card--featured reveal">
+        <div class="srv-card__tag">⭐ Más popular</div>
+        <div class="srv-card__img-wrap">
+          <img src="https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?w=500&q=80" alt="Servicio express" class="srv-card__img"/>
+          <div class="srv-card__overlay"></div>
+        </div>
+        <div class="srv-card__body">
+          <div class="srv-card__icon">⚡</div>
+          <h3>Servicio Express</h3>
+          <p>¿Necesitas tu ropa urgente? Recogida el mismo día y entrega en menos de 24 horas.</p>
+          <ul><li>✓ Recogida el mismo día</li><li>✓ Entrega en 24 horas</li><li>✓ Notificación por WhatsApp</li></ul>
+          <a href="#contacto" class="srv-link">Solicitar →</a>
+        </div>
+      </div>
+
+      <div class="srv-card reveal">
+        <div class="srv-card__img-wrap">
+          <img src="https://images.unsplash.com/photo-1545173168-9f1947eebb7f?w=500&q=80" alt="Planchado" class="srv-card__img"/>
+          <div class="srv-card__overlay"></div>
+        </div>
+        <div class="srv-card__body">
+          <div class="srv-card__icon">👔</div>
+          <h3>Planchado Profesional</h3>
+          <p>Dejamos cada prenda impecable. Ideal para ropa de oficina, uniformes y ropa especial.</p>
+          <ul><li>✓ Planchado a vapor profesional</li><li>✓ Camisas, pantalones, vestidos</li><li>✓ Uniformes escolares</li></ul>
+          <a href="#contacto" class="srv-link">Solicitar →</a>
+        </div>
+      </div>
+
+      <div class="srv-card reveal">
+        <div class="srv-card__img-wrap">
+          <img src="https://images.unsplash.com/photo-1583845112203-29329902332e?w=500&q=80" alt="Ropa de cama" class="srv-card__img"/>
+          <div class="srv-card__overlay"></div>
+        </div>
+        <div class="srv-card__body">
+          <div class="srv-card__icon">🛏️</div>
+          <h3>Ropa de Cama</h3>
+          <p>Sábanas, cobijas y toallas lavadas con productos especiales para dejarlas frescas.</p>
+          <ul><li>✓ Sábanas y fundas</li><li>✓ Cobijas y colchas</li><li>✓ Toallas y batas de baño</li></ul>
+          <a href="#contacto" class="srv-link">Solicitar →</a>
+        </div>
+      </div>
+
+      <div class="srv-card reveal">
+        <div class="srv-card__img-wrap">
+          <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=500&q=80" alt="Lavado delicado" class="srv-card__img"/>
+          <div class="srv-card__overlay"></div>
+        </div>
+        <div class="srv-card__body">
+          <div class="srv-card__icon">👗</div>
+          <h3>Lavado Delicado</h3>
+          <p>Para prendas especiales: vestidos de noche, lencería fina y ropa de temporada.</p>
+          <ul><li>✓ Lavado a mano si necesario</li><li>✓ Productos suaves</li><li>✓ Empaque especial</li></ul>
+          <a href="#contacto" class="srv-link">Solicitar →</a>
+        </div>
+      </div>
+
+      <div class="srv-card reveal">
+        <div class="srv-card__img-wrap">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&q=80" alt="Plan empresarial" class="srv-card__img"/>
+          <div class="srv-card__overlay"></div>
+        </div>
+        <div class="srv-card__body">
+          <div class="srv-card__icon">🏢</div>
+          <h3>Plan Empresarial</h3>
+          <p>Para hoteles, restaurantes, spas. Recogida programada y precios especiales.</p>
+          <ul><li>✓ Recogida programada semanal</li><li>✓ Factura fiscal disponible</li><li>✓ Precios por volumen</li></ul>
+          <a href="#contacto" class="srv-link">Solicitar →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SPLIT BANNER -->
+<section class="split-banner">
+  <div class="split-banner__img">
+    <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=900&q=80" alt="Lavandería profesional"/>
+  </div>
+  <div class="split-banner__content reveal">
+    <p class="label-tag">— ¿Por qué elegirnos?</p>
+    <h2>Más que una lavandería,<br>un servicio <span>de confianza</span></h2>
+    <p>Desde 2022 servimos a cientos de familias y empresas en Santiago. Cada prenda la tratamos con el mismo cuidado que si fuera nuestra.</p>
+    <div class="split-features">
+      <div class="sf"><div class="sf__icon">✅</div><div><strong>100% Auténticos</strong><span>Verificamos cada prenda antes de devolvértela</span></div></div>
+      <div class="sf"><div class="sf__icon">🌸</div><div><strong>Aromas a elegir</strong><span>Lavanda, coco, bebé o sin fragancia</span></div></div>
+      <div class="sf"><div class="sf__icon">📱</div><div><strong>Seguimiento en tiempo real</strong><span>Te avisamos cada paso por WhatsApp</span></div></div>
+      <div class="sf"><div class="sf__icon">↩</div><div><strong>Garantía de satisfacción</strong><span>Si no quedas feliz, lo rehacemos gratis</span></div></div>
+    </div>
+    <a href="#contacto" class="btn btn--primary btn--xl" style="margin-top:1.5rem">Reservar Ahora →</a>
+  </div>
+</section>
+
+<!-- PRECIOS -->
+<section class="precios" id="precios">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="label-tag">— Precios claros</p>
+      <h2>Sin sorpresas. <span>Tú decides.</span></h2>
+      <p class="section-sub">Todos los planes incluyen recogida y entrega a domicilio gratis.</p>
+    </div>
+    <div class="precios__grid">
+
+      <div class="plan reveal">
+        <div class="plan__header"><div class="plan__icon">🧺</div><h3>Básico</h3><p>Lavado y secado</p></div>
+        <div class="plan__price"><span class="price-num">$150</span><span class="price-per">por carga (5 kg)</span></div>
+        <ul class="plan__list">
+          <li class="yes">✓ Lavado y secado completo</li>
+          <li class="yes">✓ Doblado básico</li>
+          <li class="yes">✓ Entrega en 48 horas</li>
+          <li class="yes">✓ Recogida a domicilio gratis</li>
+          <li class="no">✗ Planchado</li>
+          <li class="no">✗ Entrega en 24 hrs</li>
+          <li class="no">✗ Aroma premium</li>
+        </ul>
+        <a href="#contacto" class="btn btn--outline w100">Elegir Básico</a>
+      </div>
+
+      <div class="plan plan--featured reveal">
+        <div class="plan__badge">⚡ Más elegido</div>
+        <div class="plan__header"><div class="plan__icon">⚡</div><h3>Express</h3><p>Lavado + planchado</p></div>
+        <div class="plan__price"><span class="price-num">$250</span><span class="price-per">por carga (5 kg)</span></div>
+        <ul class="plan__list">
+          <li class="yes">✓ Lavado y secado completo</li>
+          <li class="yes">✓ Planchado incluido</li>
+          <li class="yes">✓ Entrega en 24 horas</li>
+          <li class="yes">✓ Recogida a domicilio gratis</li>
+          <li class="yes">✓ Notificación por WhatsApp</li>
+          <li class="yes">✓ Aroma a elegir</li>
+          <li class="no">✗ Tratamiento anti-manchas</li>
+        </ul>
+        <a href="#contacto" class="btn btn--primary w100">Elegir Express</a>
+      </div>
+
+      <div class="plan reveal">
+        <div class="plan__header"><div class="plan__icon">👑</div><h3>Premium</h3><p>Servicio completo VIP</p></div>
+        <div class="plan__price"><span class="price-num">$400</span><span class="price-per">por carga (5 kg)</span></div>
+        <ul class="plan__list">
+          <li class="yes">✓ Lavado y secado completo</li>
+          <li class="yes">✓ Planchado profesional</li>
+          <li class="yes">✓ Entrega en 12 horas</li>
+          <li class="yes">✓ Recogida prioritaria</li>
+          <li class="yes">✓ Bolsa de entrega premium</li>
+          <li class="yes">✓ Tratamiento anti-manchas</li>
+          <li class="yes">✓ Aroma premium exclusivo</li>
+        </ul>
+        <a href="#contacto" class="btn btn--outline w100">Elegir Premium</a>
+      </div>
+
+    </div>
+    <div class="extras-box reveal">
+      <h3>🧾 Servicios adicionales</h3>
+      <div class="extras-grid">
+        <div class="extra"><span>👔 Camisa planchada</span><strong>$25</strong></div>
+        <div class="extra"><span>👖 Pantalón planchado</span><strong>$30</strong></div>
+        <div class="extra"><span>🛏️ Juego de sábanas</span><strong>$120</strong></div>
+        <div class="extra"><span>🧥 Cobija mediana</span><strong>$80</strong></div>
+        <div class="extra"><span>🧺 Carga extra (+1 kg)</span><strong>$25</strong></div>
+        <div class="extra"><span>🌸 Aroma premium</span><strong>$20</strong></div>
+        <div class="extra"><span>👗 Pieza delicada</span><strong>$50</strong></div>
+        <div class="extra"><span>🏢 Plan empresarial</span><strong>Consultar</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section class="pasos" id="pasos">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="label-tag">— Súper fácil</p>
+      <h2>¿Cómo <span>funciona?</span></h2>
+      <p class="section-sub">En solo 4 pasos tu ropa queda impecable</p>
+    </div>
+    <div class="pasos__row">
+      <div class="paso reveal">
+        <div class="paso__num">01</div>
+        <div class="paso__img-wrap"><img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=400&q=80" alt="Reservar" class="paso__img"/></div>
+        <div class="paso__body"><div class="paso__icon">📱</div><h3>Reservas</h3><p>Escríbenos por WhatsApp o completa el formulario. Cuéntanos qué necesitas y tu dirección.</p></div>
+      </div>
+      <div class="paso__connector reveal">→</div>
+      <div class="paso reveal">
+        <div class="paso__num">02</div>
+        <div class="paso__img-wrap"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Recogemos" class="paso__img"/></div>
+        <div class="paso__body"><div class="paso__icon">🚚</div><h3>Recogemos</h3><p>Pasamos a tu domicilio a recoger la ropa. Sin costo extra. Solo deja la bolsa lista.</p></div>
+      </div>
+      <div class="paso__connector reveal">→</div>
+      <div class="paso reveal">
+        <div class="paso__num">03</div>
+        <div class="paso__img-wrap"><img src="https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?w=400&q=80" alt="Lavamos" class="paso__img"/></div>
+        <div class="paso__body"><div class="paso__icon">🫧</div><h3>Lavamos</h3><p>Procesamos tu ropa con los mejores productos. Te enviamos foto cuando esté lista.</p></div>
+      </div>
+      <div class="paso__connector reveal">→</div>
+      <div class="paso reveal">
+        <div class="paso__num">04</div>
+        <div class="paso__img-wrap"><img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=400&q=80" alt="Entregamos" class="paso__img"/></div>
+        <div class="paso__body"><div class="paso__icon">✨</div><h3>Entregamos</h3><p>Tu ropa limpia, doblada y perfumada, directo a tu puerta. ¡Lista para usar!</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="galeria">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="label-tag">— Nuestro trabajo</p>
+      <h2>Resultados que <span>hablan solos</span></h2>
+    </div>
+    <div class="galeria__grid">
+      <div class="gal-item gal-item--tall reveal"><img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=600&q=80" alt="Ropa doblada"/><div class="gal-item__caption">Ropa perfectamente doblada</div></div>
+      <div class="gal-item reveal"><img src="https://images.unsplash.com/photo-1545173168-9f1947eebb7f?w=600&q=80" alt="Planchado"/><div class="gal-item__caption">Planchado profesional</div></div>
+      <div class="gal-item reveal"><img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=600&q=80" alt="Entrega"/><div class="gal-item__caption">Entrega a domicilio</div></div>
+      <div class="gal-item reveal"><img src="https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?w=600&q=80" alt="Sábanas"/><div class="gal-item__caption">Ropa de cama impecable</div></div>
+      <div class="gal-item gal-item--wide reveal"><img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=900&q=80" alt="Lavandería"/><div class="gal-item__caption">Nuestras instalaciones</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="testimonios" id="testimonios">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="label-tag">— Opiniones reales</p>
+      <h2>Lo que dicen nuestros <span>clientes</span></h2>
+    </div>
+    <div class="testi__grid">
+      <div class="testi reveal">
+        <div class="testi__stars">⭐⭐⭐⭐⭐</div>
+        <p>"Increíble servicio. Dejé mi ropa el lunes por la mañana y me la entregaron el martes perfectamente doblada y con un aroma delicioso. ¡Nunca más lavo en casa!"</p>
+        <div class="testi__author">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face" alt="María R." class="testi__avatar"/>
+          <div><strong>María Rodríguez</strong><span>Cliente desde 2023 · Santiago</span></div>
+        </div>
+      </div>
+      <div class="testi reveal">
+        <div class="testi__stars">⭐⭐⭐⭐⭐</div>
+        <p>"Uso el plan express cada semana para mis camisas de trabajo. Me las regresan como recién compradas. Vale cada peso. Totalmente recomendado."</p>
+        <div class="testi__author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="Carlos L." class="testi__avatar"/>
+          <div><strong>Carlos López</strong><span>Cliente desde 2022 · Santiago</span></div>
+        </div>
+      </div>
+      <div class="testi reveal">
+        <div class="testi__stars">⭐⭐⭐⭐⭐</div>
+        <p>"Soy mamá de 3 niños y este servicio me cambió la vida. Recogen, lavan y entregan. Siempre puntuales y súper atentos. Lo recomiendo con los ojos cerrados."</p>
+        <div class="testi__author">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="Ana P." class="testi__avatar"/>
+          <div><strong>Ana Pérez</strong><span>Cliente desde 2024 · Santiago</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto" id="contacto">
+  <div class="container contacto__inner">
+    <div class="contacto__left reveal">
+      <p class="label-tag">— Reserva ahora</p>
+      <h2>Tu ropa limpia<br><span>en 24 horas</span></h2>
+      <p>Escríbenos y coordinamos la recogida hoy mismo. Respondemos en menos de 30 minutos por WhatsApp.</p>
+      <div class="contact-cards">
+        <a href="https://wa.me/18093260872" target="_blank" class="contact-card">
+          <span class="contact-card__icon">💬</span>
+          <div><strong>WhatsApp</strong><span>+1 (809) 326-0872</span></div>
+          <span class="contact-card__arrow">→</span>
+        </a>
+        <a href="mailto:hola@bubblexpress.com" class="contact-card">
+          <span class="contact-card__icon">📧</span>
+          <div><strong>Correo electrónico</strong><span>hola@bubblexpress.com</span></div>
+          <span class="contact-card__arrow">→</span>
+        </a>
+        <div class="contact-card">
+          <span class="contact-card__icon">🕐</span>
+          <div><strong>Horario de atención</strong><span>Lun–Sáb: 7:00 AM – 8:00 PM</span></div>
+        </div>
+        <div class="contact-card">
+          <span class="contact-card__icon">📍</span>
+          <div><strong>Zona de cobertura</strong><span>Santiago y alrededores</span></div>
+        </div>
+      </div>
+      <div class="contacto__img-wrap">
+        <img src="https://images.unsplash.com/photo-1521791055366-0d553872952f?w=600&q=80" alt="Equipo BubbleXpress" class="contacto__img"/>
+        <div class="contacto__img-badge"><span>🚚</span><div><strong>Recogida gratis</strong><span>Sin costo adicional</span></div></div>
+      </div>
+    </div>
+    <div class="contacto__right reveal">
+      <form class="form-box" id="contactForm">
+        <h3>Solicita tu recogida</h3>
+        <p class="form-sub">Completa el formulario y te contactamos en 30 minutos ⚡</p>
+        <div class="form-row">
+          <div class="fg"><label>Nombre completo</label><input type="text" placeholder="Ej: Juan García" required/></div>
+          <div class="fg"><label>WhatsApp / Teléfono</label><input type="tel" placeholder="+1 (809) 000-0000" required/></div>
+        </div>
+        <div class="fg">
+          <label>Servicio que necesitas</label>
+          <select required>
+            <option value="">Selecciona un servicio...</option>
+            <option>🧺 Plan Básico — Lavado y Secado ($150)</option>
+            <option>⚡ Plan Express — Lavado + Planchado ($250)</option>
+            <option>👑 Plan Premium — Servicio Completo ($400)</option>
+            <option>🛏️ Ropa de Cama</option>
+            <option>👗 Lavado Delicado</option>
+            <option>🏢 Plan Empresarial</option>
+          </select>
+        </div>
+        <div class="fg"><label>Dirección de recogida</label><input type="text" placeholder="Calle, número, sector, ciudad" required/></div>
+        <div class="fg">
+          <label>Aroma preferido (opcional)</label>
+          <select>
+            <option value="">Sin preferencia</option>
+            <option>🌸 Lavanda</option>
+            <option>🥥 Coco</option>
+            <option>👶 Bebé (suave)</option>
+            <option>🍋 Limón fresco</option>
+            <option>❌ Sin fragancia</option>
+          </select>
+        </div>
+        <div class="fg"><label>Instrucciones especiales (opcional)</label><textarea rows="3" placeholder="Ej: Tengo una mancha de café en una camisa blanca..."></textarea></div>
+        <button type="submit" class="btn btn--primary btn--xl w100">🚀 Solicitar Recogida Ahora</button>
+        <p class="form-note">🔒 Tu información es privada. Solo la usamos para coordinar tu servicio.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__top">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo">🫧 BubbleXpress</div>
+        <p>La lavandería express que cuida tu ropa como si fuera nuestra. Rápido, limpio y sin complicaciones.</p>
+        <div class="footer__redes">
+          <a href="#" class="red-btn">📘 Facebook</a>
+          <a href="#" class="red-btn">📸 Instagram</a>
+          <a href="https://wa.me/18093260872" class="red-btn">💬 WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Servicios</h4>
+        <a href="#servicios">Lavado & Secado</a>
+        <a href="#servicios">Servicio Express</a>
+        <a href="#servicios">Planchado</a>
+        <a href="#servicios">Ropa de Cama</a>
+        <a href="#servicios">Plan Empresarial</a>
+      </div>
+      <div class="footer__col">
+        <h4>Empresa</h4>
+        <a href="#pasos">¿Cómo funciona?</a>
+        <a href="#precios">Precios</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="footer__col">
+        <h4>Horario</h4>
+        <p>Lunes – Viernes</p>
+        <strong>7:00 AM – 8:00 PM</strong>
+        <p style="margin-top:.75rem">Sábados</p>
+        <strong>8:00 AM – 6:00 PM</strong>
+        <p style="margin-top:.75rem;color:#e05">Domingos: Cerrado</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>© <span id="year"></span> BubbleXpress. Todos los derechos reservados. Hecho con 🫧 en Santiago, RD.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/18093260872" class="wa-float" target="_blank">
+  <svg viewBox="0 0 32 32" width="28" height="28" fill="white"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.73.7 5.3 1.93 7.54L.5 31.5l8.22-1.9A15.47 15.47 0 0016 31.5c8.56 0 15.5-6.94 15.5-15.5S24.56.5 16 .5zm0 28.22a12.7 12.7 0 01-6.45-1.76l-.46-.28-4.88 1.13 1.17-4.74-.3-.49A12.72 12.72 0 013.28 16C3.28 9.27 9.27 3.28 16 3.28S28.72 9.27 28.72 16 22.73 28.72 16 28.72zm7-9.13c-.38-.19-2.26-1.11-2.61-1.24-.35-.12-.61-.19-.87.2-.26.38-1 1.24-1.23 1.5-.22.25-.45.28-.83.1a10.46 10.46 0 01-3.08-1.9 11.5 11.5 0 01-2.13-2.65c-.22-.38 0-.59.17-.78.17-.17.38-.44.57-.67.19-.22.25-.38.38-.63.13-.25.06-.47-.03-.66-.1-.2-.87-2.1-1.19-2.87-.31-.75-.63-.65-.87-.66h-.74c-.25 0-.66.1-1 .47-.35.38-1.33 1.3-1.33 3.17s1.36 3.67 1.55 3.92c.19.26 2.67 4.08 6.47 5.72.9.39 1.61.62 2.16.8.91.29 1.73.25 2.38.15.73-.11 2.26-.92 2.58-1.81.32-.89.32-1.65.22-1.81-.1-.16-.35-.25-.73-.44z"/></svg>
+  <span>¿Hablamos?</span>
+</a>
+
+<div class="toast" id="toast"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
